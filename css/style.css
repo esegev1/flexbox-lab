@@ -10,6 +10,7 @@ body {
 
 nav {
     display: flex;
+    justify-content: space-between;
     background-color: white;
     padding: 8px 16px;
     /* align-items: baseline; */
@@ -57,7 +58,7 @@ input {
 main {
     display: flex;
     flex-wrap:wrap;
-    justify-content: space-between;
+    /* justify-content: space-between; */
     align-items: center;
     column-gap: 15px;
     background-color: white;
@@ -93,11 +94,13 @@ nav button {
 #destinations {
     display: flex;
     align-items: center;
+    column-gap: 15px;
 }
 
 #actions {
     display: flex;
     align-items: center;
+    column-gap: 15px;
 }
 
 #subnav {
